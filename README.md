@@ -1,15 +1,17 @@
-# Pizza-Production-Analysis-
-This is a task given to me by my tutor to Find 
-The total revenue,
-The total quantity sold,
-The peak hours of sales.
+# Pizza Production Analysis
+
+This project analyzes pizza sales data to determine:
+
+- Total Revenue
+- Total Quantity Sold
+- Peak Sales Hours
 
 ## Results
-Total Revenue, Quantity Sold and Peak Hours
+Insights were generated on revenue trends, quantity sold, and peak demand periods.
 
-## Tools used 
-Python
-Pandas
-Numpy
-Matplotlib
-Seaborn
+## Tools Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
